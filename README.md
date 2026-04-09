@@ -17,7 +17,7 @@ A dark theme for [OpenCode](https://opencode.ai) based on the beautiful [Ayu](ht
      https://raw.githubusercontent.com/postrednik/opencode-ayu-theme/main/.opencode/themes/ayu-dark.json
    ```
 
-3. Add to your `~/.config/opencode/opencode.json`:
+3. Add to your `~/.config/opencode/tui.json`:
    ```json
    {
      "theme": "ayu-dark"
